@@ -4,4 +4,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"oc","k":"textbook/components/power-cables","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"docs","h":96,"c":"$Q2"}]]
-0:{"b":"BdbCKbEOlXxYocuiEe3DZ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"jmKKu8wRgB7a1jdxWpW4l","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

@@ -1,7 +1,7 @@
-:HL["/_next/static/chunks/38dgfy4yhu1j7.css","style"]
+:HL["/_next/static/chunks/1n2gf5mwkkhem.css","style"]
 :HL["/_next/static/chunks/3gj834u5v58ps.css","style"]
 :HL["/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"oc","k":"textbook/systems/variable-speed","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"docs","h":96,"c":"$Q2"}]]
-0:{"b":"Vzqmj4ggSwaVXTW_X5dGD","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"hTybiBF-Q_rfFh41xwii-","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

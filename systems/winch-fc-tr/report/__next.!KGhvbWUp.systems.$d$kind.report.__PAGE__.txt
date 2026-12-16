@@ -5,7 +5,7 @@
 f:"$Sreact.suspense"
 10:"/_next/static/chunks/2rfn94rnb6pz1.js"
 11:"/_next/static/chunks/211ex7hif3299.js"
-12:"/_next/static/chunks/1jvh8tqo4eulx.js"
+12:"/_next/static/chunks/3dw_uzkfng5n_.js"
 13:I[51911,["$4","$10","$11","$12"],"default"]
 14:I[97367,["$4"],"OutletBoundary"]
 17:"ViewportBoundary"
@@ -16,12 +16,12 @@ f:"$Sreact.suspense"
 8:X
 8:C
 9:X
-e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","div",null,{"children":[null,null,["$","$f",null,{"children":["$","$L13",null,{"kind":"winch-fc-tr","showReport":true}]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/211ex7hif3299.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/1jvh8tqo4eulx.js","async":true}]],["$","$L14",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$9"}}]]
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","div",null,{"children":[null,null,["$","$f",null,{"children":["$","$L13",null,{"kind":"winch-fc-tr","showReport":true}]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/211ex7hif3299.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/3dw_uzkfng5n_.js","async":true}]],["$","$L14",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$9"}}]]
 c:[["children",{"s":"report","h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$8","s":"$9"},"c":"$Qe"}]]
 a:[["children",{"s":{"n":"kind","t":"d","k":"winch-fc-tr","s":[]},"h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
 2:[["children",{"s":"systems","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
 1:[["children",{"s":"(home)","h":32,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"DriveConstructor"}],["$","meta","1",{"name":"description","content":"Online education tool for electrical engineering students"}],["$","link","2",{"rel":"icon","href":"/_next/static/media/logo.1338eg946tiw2.svg","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$9"}},"u":"$@1d","b":"48PS39RbBewIeA-UvO6Js"}
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"DriveConstructor"}],["$","meta","1",{"name":"description","content":"Online education tool for electrical engineering students"}],["$","link","2",{"rel":"icon","href":"/_next/static/media/logo.1338eg946tiw2.svg","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$9"}},"u":"$@1d","b":"lxDieSR8TBT9m2KUjrqUt"}
 15:null
 1d:true
 9:300

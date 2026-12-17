@@ -1,0 +1,53 @@
+{
+  "version": 4,
+  "routes": {
+    "/docs/exercises/conveyors": {},
+    "/docs/exercises/drive-systems": {},
+    "/docs/exercises/electric-machines": {},
+    "/docs/exercises/frequency-converters": {},
+    "/docs/exercises": {},
+    "/docs/exercises/pumps": {},
+    "/docs/exercises/turbines": {},
+    "/docs/exercises/winches": {},
+    "/docs/textbook/applications/conveyors/conveyor-parameters": {},
+    "/docs/textbook/applications/conveyors": {},
+    "/docs/textbook/applications": {},
+    "/docs/textbook/applications/pumps": {},
+    "/docs/textbook/applications/pumps/pump-parameters": {},
+    "/docs/textbook/applications/pumps/pump-types": {},
+    "/docs/textbook/applications/turbines": {},
+    "/docs/textbook/applications/winches": {},
+    "/docs/textbook/components/altitude-derating": {},
+    "/docs/textbook/components/ambient-coolant": {},
+    "/docs/textbook/components/duties-overloads": {},
+    "/docs/textbook/components/electric-machines": {},
+    "/docs/textbook/components/frequency-converters": {},
+    "/docs/textbook/components/gearboxes": {},
+    "/docs/textbook/components/grid": {},
+    "/docs/textbook/components": {},
+    "/docs/textbook/components/power-cables": {},
+    "/docs/textbook/components/protection": {},
+    "/docs/textbook/components/transformers": {},
+    "/docs/textbook": {},
+    "/docs/textbook/systems/energy-saving": {},
+    "/docs/textbook/systems": {},
+    "/docs/textbook/systems/inertia": {},
+    "/docs/textbook/systems/influence-grid": {},
+    "/docs/textbook/systems/influence-machine": {},
+    "/docs/textbook/systems/optimal-systems": {},
+    "/docs/textbook/systems/sizing-principals": {},
+    "/docs/textbook/systems/variable-speed": {}
+  },
+  "dynamicRoutes": {
+    "/docs/[[...slug]]": {
+      "dataRoute": null,
+      "dataRouteRegex": null,
+      "fallback": null,
+      "fallbackRevalidate": false,
+      "fallbackSourceRoute": "/docs/[[...slug]]",
+      "routeRegex": "^\\/docs(?:\\/(.+?))?(?:\\/)?$",
+      "allowHeader": []
+    }
+  },
+  "notFoundRoutes": []
+}

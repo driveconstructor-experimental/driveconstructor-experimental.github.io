@@ -1,0 +1,8 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///home/ag-libs/git/dc-docs/content/docs/exercises/images/WT2.png.mjs%20(structured%20image%20object%20with%20data%20url)"],"sourcesContent":["import src from \"IMAGE\";\nexport default { src, width: 532, height: 193, blurWidth: 8, blurHeight: 3, blurDataURL: \"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAADCAIAAAAhqtkfAAAASElEQVR42gVACwqAIAz1/mcMIrIITEpnbnvzEw5c93Vhyk8MMVwNevhNanGmUvPbAAh/8R5jMCVTdd0ghZqhmwnlOacWSqf/AQCoRLsGs6wMAAAAAElFTkSuQmCC\"};\n"],"names":["src","width","height","blurWidth","blurHeight","blurDataURL"],"mappings":";;;;AAAA;;uCACe;IAAEA,KAAAA,kKAAG;IAAEC,OAAO;IAAKC,QAAQ;IAAKC,WAAW;IAAGC,YAAY;IAAGC,aAAa;AAAoM"}},
+    {"offset": {"line": 20, "column": 0}, "map": {"version":3,"sources":["file:///home/ag-libs/git/dc-docs/content/docs/exercises/images/WT5.png.mjs%20(structured%20image%20object%20with%20data%20url)"],"sourcesContent":["import src from \"IMAGE\";\nexport default { src, width: 291, height: 193, blurWidth: 8, blurHeight: 5, blurDataURL: \"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAFCAIAAAD38zoCAAAAZElEQVR42k2Myw5AMBBF+///ZmEpkWAhVepRZWbamaIb4WzvPUddKTmjm67xm72S3C8qMe+jaevK2SGfvoEAJIZznsi7+4fiELIEi4V1lkCRUAiZMKdiNg47eqMZQRAO3fdl8QA2JHM2JRcSGgAAAABJRU5ErkJggg==\"};\n"],"names":["src","width","height","blurWidth","blurHeight","blurDataURL"],"mappings":";;;;AAAA;;uCACe;IAAEA,KAAAA,kKAAG;IAAEC,OAAO;IAAKC,QAAQ;IAAKC,WAAW;IAAGC,YAAY;IAAGC,aAAa;AAA4O"}},
+    {"offset": {"line": 37, "column": 0}, "map": {"version":3,"sources":[],"sourcesContent":[],"names":[],"mappings":""}}]
+}

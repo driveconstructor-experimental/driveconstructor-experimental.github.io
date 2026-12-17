@@ -2,6 +2,6 @@
 :HL["/_next/static/chunks/3gj834u5v58ps.css","style"]
 :HL["/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
-2:[["children",{"s":{"n":"slug","t":"oc","k":"textbook/components/transformers","s":[]},"h":96,"c":"$Q3"}]]
-1:[["children",{"s":"docs","h":96,"c":"$Q2"}]]
-0:{"b":"oki9gg9MIRFQpJW-eI9KD","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+2:[["children",{"s":{"n":"slug","t":"oc","k":"textbook/components/transformers","s":[]},"h":64,"c":"$Q3"}]]
+1:[["children",{"s":"docs","h":32,"c":"$Q2"}]]
+0:{"b":"YDA_zeVkVavaCKiGn7HkZ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

@@ -1,7 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":[],"sourcesContent":[],"names":[],"mappings":""}},
-    {"offset": {"line": 3746, "column": 0}, "map": {"version":3,"sources":["file:///home/ag-libs/git/dc-docs/content/docs/textbook/components/images/container.png.mjs%20(structured%20image%20object%20with%20data%20url)"],"sourcesContent":["import src from \"IMAGE\";\nexport default { src, width: 1228, height: 819, blurWidth: 8, blurHeight: 5, blurDataURL: \"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAFCAIAAAD38zoCAAAAiElEQVR42gF9AIL/AP////////////38/Pj49+vr6vr6+f///wD////w8PDo6Obo6OPa2dXNy8fp6Of///8A/f39xsbHoqKhxcO+tbSwo6Kfvrq07ezpAOXl5J+enJeVlLeyq4WCf4OCgMnGw/v6+gD8/Pzn5uXAu7W0qp63r6bd2tj8/Pv///+1AWS0fFUO+QAAAABJRU5ErkJggg==\"};\n"],"names":["src","width","height","blurWidth","blurHeight","blurDataURL"],"mappings":";;;;AAAA;;uCACe;IAAEA,KAAAA,qLAAG;IAAEC,OAAO;IAAMC,QAAQ;IAAKC,WAAW;IAAGC,YAAY;IAAGC,aAAa;AAA4R"}}]
-}

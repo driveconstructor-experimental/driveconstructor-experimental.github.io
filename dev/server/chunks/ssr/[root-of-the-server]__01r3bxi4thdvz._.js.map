@@ -1,8 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":[],"sourcesContent":[],"names":[],"mappings":""}},
-    {"offset": {"line": 1701, "column": 0}, "map": {"version":3,"sources":["file:///home/ag-libs/git/dc-docs/content/docs/exercises/images/C1.png.mjs%20(structured%20image%20object%20with%20data%20url)"],"sourcesContent":["import src from \"IMAGE\";\nexport default { src, width: 520, height: 125, blurWidth: 8, blurHeight: 2, blurDataURL: \"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAACCAIAAADq9gq6AAAAPUlEQVR42gEyAM3/APj5+PLz8/b39vn6+fr6+uDh4PDx79/f3gDY7NX0+vbw+PLg7936+vrM2snJ5rzb3dlixivoUOx0LwAAAABJRU5ErkJggg==\"};\n"],"names":["src","width","height","blurWidth","blurHeight","blurDataURL"],"mappings":";;;;AAAA;;uCACe;IAAEA,KAAAA,iKAAG;IAAEC,OAAO;IAAKC,QAAQ;IAAKC,WAAW;IAAGC,YAAY;IAAGC,aAAa;AAAwL"}},
-    {"offset": {"line": 1718, "column": 0}, "map": {"version":3,"sources":["file:///home/ag-libs/git/dc-docs/content/docs/exercises/images/C5.png.mjs%20(structured%20image%20object%20with%20data%20url)"],"sourcesContent":["import src from \"IMAGE\";\nexport default { src, width: 1040, height: 206, blurWidth: 8, blurHeight: 2, blurDataURL: \"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAACCAIAAADq9gq6AAAAPUlEQVR42gEyAM3/APv7+vn49/f29vf19ff29vf39vr7+vz8/ADu8Ovk5OPZ2dnd3d3e3t7f3t7u7+319/Ny5yy725MwTwAAAABJRU5ErkJggg==\"};\n"],"names":["src","width","height","blurWidth","blurHeight","blurDataURL"],"mappings":";;;;AAAA;;uCACe;IAAEA,KAAAA,iKAAG;IAAEC,OAAO;IAAMC,QAAQ;IAAKC,WAAW;IAAGC,YAAY;IAAGC,aAAa;AAAwL"}}]
-}
